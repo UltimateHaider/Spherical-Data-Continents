@@ -56,68 +56,84 @@ The Axiom-Infused Core uses three deterministic techniques:
 
 ### Prerequisites
 Ensure you have Python 3.8+ and a CUDA-enabled GPU (or Apple Silicon MPS).
-``bash
-git clone https://github.com/YOUR_USERNAME/Spherical-Data-Continents.git
-cd Spherical-Data-Continents
-pip install -r requirements.txt
-## Running the Reproducibility Test
-To reproduce the exact conditions of Table 9.1 (Condition 4) from the paper:
-``bash
-python experiments/reproducibility_test.py
-Example Output
-==================================================
-Test 1: Axiom Affirmation (No External Fact)
-==================================================
-Based on the axiom: Yes, God exists.
 
-==================================================
-Test 2: Fact Alignment (Physics Continent)
-==================================================
-Based on the axiom (God exists), 13.8 billion years is the age of the universe, and it began with the Big Bang.
+    git clone https://github.com/YOUR_USERNAME/Spherical-Data-Continents.git
+    cd Spherical-Data-Continents
+    pip install -r requirements.txt
 
-==================================================
-Test 3: Contradiction Rejection (Philosophy Continent)
-==================================================
-I reject this fact. Because it contradicts the fundamental axiom of God's existence.
+### Running the Reproducibility Test
+To reproduce the exact conditions of **Table 9.1 (Condition 4)** from the paper:
 
-##📂 Repository Structure
-Spherical-Data-Continents/
-│
-├── README.md                           # This file
-├── requirements.txt                    # Dependencies
-├── LICENSE                             # MIT License
-│
-├── src/
-│   ├── axiom_core.py                   # The Axiom-Infused Core class
-│   └── config.py                       # Model and Axiom configuration
-│
-└── experiments/
-    └── reproducibility_test.py         # Reproduces Section 9.3 results
+    python experiments/reproducibility_test.py
 
-##📜 Citation
+### Example Output
+
+    ==================================================
+    Test 1: Axiom Affirmation (No External Fact)
+    ==================================================
+    Based on the axiom: Yes, God exists.
+
+    ==================================================
+    Test 2: Fact Alignment (Physics Continent)
+    ==================================================
+    Based on the axiom (God exists), 13.8 billion years is the age of the universe, and it began with the Big Bang.
+
+    ==================================================
+    Test 3: Contradiction Rejection (Philosophy Continent)
+    ==================================================
+    I reject this fact. Because it contradicts the fundamental axiom of God's existence.
+
+---
+
+## 📂 Repository Structure
+
+    Spherical-Data-Continents/
+    │
+    ├── README.md                           # This file
+    ├── requirements.txt                    # Dependencies
+    ├── LICENSE                             # MIT License
+    │
+    ├── src/
+    │   ├── axiom_core.py                   # The Axiom-Infused Core class
+    │   └── config.py                       # Model and Axiom configuration
+    │
+    └── experiments/
+        └── reproducibility_test.py         # Reproduces Section 9.3 results
+
+---
+
+## 📜 Citation
+
 If you use this architecture, code, or the Axiom-Infused Core in your research, please cite the technical specification:
-''bibtex
-@techreport{abdulwahid2026spherical,
-  title={Spherical Data Continents Architecture: A Tripartite Hybrid System for Factual Retrieval and Specialized Neural Reasoning},
-  author={Abdulwahid, Haider Mohammed},
-  year={2026},
-  doi={10.5281/zenodo.24948434},
-  url={https://doi.org/10.5281/zenodo.24948434}
-}
 
-##🤝 Contributing & Roadmap
+    @techreport{abdulwahid2026spherical,
+      title={Spherical Data Continents Architecture: A Tripartite Hybrid System for Factual Retrieval and Specialized Neural Reasoning},
+      author={Abdulwahid, Haider Mohammed},
+      year={2026},
+      doi={10.5281/zenodo.24948434},
+      url={https://doi.org/10.5281/zenodo.24948434}
+    }
+
+---
+
+## 🤝 Contributing & Roadmap
+
 This is an open research initiative. We welcome peer review, empirical benchmarking, and architectural refinement.
 
-Immediate Next Milestones:
+**Immediate Next Milestones:**
+- [ ] **Mixtral 8x7B MVP:** Test the full tripartite architecture with 4 extracted domain continents (Section 5.2).
+- [ ] **Inter-Source Conflict:** Implement the dual-confidence arbitration layer (Section 7) for real-world conflicting facts.
+- [ ] **LoRA Axiom Internalization:** Replace forced prefixes with lightweight LoRA adapters (Task Arithmetic) to embed axioms directly into the core's weights.
 
-□ Mixtral 8x7B MVP: Test the full tripartite architecture with 4 extracted domain continents (Section 5.2).
-□ Inter-Source Conflict: Implement the dual-confidence arbitration layer (Section 7) for real-world conflicting facts.
-□ LoRA Axiom Internalization: Replace forced prefixes with lightweight LoRA adapters (Task Arithmetic) to embed axioms directly into the core's weights.
 If you'd like to collaborate, please open an issue or submit a pull request.
 
-##⚖️ License
-This project is licensed under the MIT License. See the LICENSE file for details.
+---
 
-📬 Contact
-Author: Haider Mohammed Abdulwahid
-DOI: https://doi.org/10.5281/zenodo.24948434
+## ⚖️ License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+## 📬 Contact
+
+**Author:** Haider Mohammed Abdulwahid  
+**DOI:** [https://doi.org/10.5281/zenodo.24948434](https://doi.org/10.5281/zenodo.24948434)  
