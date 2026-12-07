@@ -98,7 +98,10 @@ To reproduce the exact conditions of **Table 9.1 (Condition 4)** from the paper:
     │   └── config.py                       # Model and Axiom configuration
     │
     └── experiments/
-        └── reproducibility_test.py         # Reproduces Section 9.3 results
+        ├── reproducibility_test.py # Section 9.3 (Tests 1, 2, 3)
+        ├── inter_source_conflict.py # Section 7 (Conflict Resolution)
+        ├── hyperspherical_routing.py # Section 4.3 (Routing)
+        └── axiomatic_expansion.py # Section 9.6.F (Axiom Portability)
 
 ---
 
